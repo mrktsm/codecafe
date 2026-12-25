@@ -12,6 +12,8 @@ A browser-based real-time code editor with multiuser collaboration powered by op
 
 [Video overview: OT system and editor behavior](https://www.youtube.com/watch?v=NRYpmEbF7lk)
 
+I'm [Marko](https://markotsymbaluk.com), the creator of CodeCafé, and I'm looking for a full-time software engineering job starting in February 2027. If your team is hiring, I'd love to talk.
+
 ---
 
 ## Features
